@@ -30,7 +30,7 @@ Content-Type: multipart/form-data
     "status": 200,
     "message": "검색결과 저장 성공",
     "data" : {
-              "audio_file" : plqkb0k292.wav
+              "audio_file" : plqkb0k292.wav,
               "audio_id" : "plqkb0k2b92",
               "duration" : 190.30
              }
