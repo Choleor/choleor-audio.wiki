@@ -1,7 +1,7 @@
 ## Here's API specifications
 ### base url : 
 
-### choleor-audio <----------->    client (API gateway)
+### 🤙 choleor-audio <----------->    client (API gateway)
 * Home - Audio source choice
    * `POST` <a href="https://github.com/Choleor/choleor_audio/wiki/%5BPOST%5D-Audio-choice-with-meta-information">Audio choice with meta information</a>
         * `GET` <a href= "">Audio lists for auto-complete result</a>
@@ -11,7 +11,7 @@
 * Get skeletal data from interval choice
    * `POST` <a href="https://github.com/Choleor/choleor_audio/wiki/%5BPOST%5D-Interval-choice">Interval choice</a><br><br>
 
-### choleor-audio <--------------> choleor-product
+### 🤙 choleor-audio <--------------> choleor-product
 * Measure scores for making product
-   * `POST` <a href="">Measure similarity scores between other audio source</a>
-   * `POST` <a href="">Measure average amplitude scores</a><br><br>
+   * `POST` <a href="https://github.com/Choleor/choleor_audio/wiki/%5BPOST%5D-Measure-similarity-scores-with-other-audio-source">Measure similarity scores with other audio source</a>
+   * `POST` <a href="https://github.com/Choleor/choleor_audio/wiki/%5BPOST%5D-Measure-average-amplitude-scores">Measure average amplitude scores</a><br>
