@@ -14,5 +14,4 @@
 ### 🤙 choleor-audio <--------------> choleor-product
 * Measure scores for making product
    * `POST` <a href="https://github.com/Choleor/choleor_audio/wiki/%5BPOST%5D-Measure-similarity-scores-with-other-audio-source">Measure similarity scores with other audio source</a>
-
    * `POST` <a href="https://github.com/Choleor/choleor_audio/wiki/%5BPOST%5D-Measure-average-amplitude-scores">Measure average amplitude scores</a><br>
