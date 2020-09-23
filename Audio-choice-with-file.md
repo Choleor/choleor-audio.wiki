@@ -3,7 +3,7 @@
 
 | METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-| `POST` | /audio/file | send selected audio_id after click next button |
+| `POST` | /audio/file | send uploaded file on the first page |
 
 ### 📧 Request Header
 ```
