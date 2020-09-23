@@ -31,7 +31,8 @@ Content-Type: application/json
     "message": "Information send success",
     "data" : {
               "start_audio_slice_id" : "plqkb0k2b92_5",
-              "interval_number" : "13"
+              "end_audio_slice_id": "plqkb0k2b92_17",
+              "interval_number" : 13
              }
 }
 ```
