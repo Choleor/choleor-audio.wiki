@@ -11,7 +11,6 @@
 * Get skeletal data from interval choice
    * `POST` <a href="https://github.com/Choleor/choleor_audio/wiki/%5BPOST%5D-Interval-choice">Interval choice</a><br><br>
 
-
 ### choleor-audio <--------------> choleor-product
 * Measure scores for making product
    * `POST` <a href="">Measure similarity scores between other audio source</a>
