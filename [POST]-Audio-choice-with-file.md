@@ -1,5 +1,6 @@
-## client <------> choleor-audio
-## Audio Choice with youtube url
+## 
+## Audio Choice with file
+## Communicate with web client
 
 | METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
