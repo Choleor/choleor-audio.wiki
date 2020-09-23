@@ -1,6 +1,4 @@
-## 
 ## Audio Choice with file
-## Communicate with web client
 
 | METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
