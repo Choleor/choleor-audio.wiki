@@ -1,9 +1,9 @@
 ## client <------> choleor-audio
-## Selected music
+## Audio Choice with meta information
 
 | METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-| `POST` | /audio/choice/search | send selected song_id after click next button |
+| `POST` | /audio/meta | send selected song_id after click next button |
 
 ### 📧 Request Header
 ```
@@ -13,7 +13,6 @@ Content-Type: application/json
 ### ✉️ Request Body
 ```json
 {
-    "audio_id": "plqkb0k2b92",
     "title": "Bang Bang",
     "artist": "Ariana Grande, Jessi J, Nicki Minaj"
 }
