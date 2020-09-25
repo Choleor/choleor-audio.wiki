@@ -6,7 +6,7 @@
 
 ### 📧 Request Header
 ```
-Content-Type: application/json
+Content-Type: multipart/form-data
 ```
 
 ### ✉️ Request Body
