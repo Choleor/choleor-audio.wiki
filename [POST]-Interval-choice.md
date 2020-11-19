@@ -30,8 +30,7 @@ Content-Type: application/json
     "status": 200,
     "message": "Information send success",
     "data" : {
-              "start_audio_slice_id" : "plqkb0k2b92_5",
-              "end_audio_slice_id": "plqkb0k2b92_17",
+              "user_id" : "qwierknm-dkfjdks-wkdjfkj-kjekfdkfj",
               "interval_number" : 13
              }
 }
