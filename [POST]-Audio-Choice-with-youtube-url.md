@@ -29,7 +29,9 @@ Content-Type: application/octet-stream
     "status": 200,
     "audio_id": "cqjNuSkbO6A",
     "duration": 190.30
-    "data" : Audio File (추후 streamHttpresponse 로 바뀔 수 있음)
+    "data" :{
+              Audio File(확장자는 non-wav일 수 있음, streamHttpresponse 로 바뀔 수 있음)
+            }
 ```
 
 ### 🤦 Access Failure (추후 보완)
