@@ -6,13 +6,13 @@
 
 ### 📧 Request Header
 ```
-Content-Type: multipart/form-data
+Content-Type: application/octet-stream
 ```
 
 ### ✉️ Request Body
 ```json
 {
-     "audio_file": filename.mp3(or other format),
+     "audio_file": filename.mp3(or .wav / .webm),
      "extension": "mp3"
 }
 ```
@@ -27,11 +27,10 @@ Content-Type: multipart/form-data
 ```json
 {
     "status": 200,
-    "message": "검색결과 저장 성공",
+    "audio_id": "12d2dba3-62dd-4208-90ee-8ed860a600c2",
+    "duration": 130.51,
     "data" : {
-              "audio_file" : plqkb0k292.wav,
-              "audio_id" : "plqkb0k2b92",
-              "duration" : 190.30
+              audio_file
              }
 }
 ```
