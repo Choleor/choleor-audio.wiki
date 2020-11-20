@@ -19,7 +19,7 @@ Content-Type: application/json
 
 ### 📧 Response Header
 ```
-Content-Type: multipart/form-data
+Content-Type: application/octet-stream
 ```
 
 ### ✉️ Response Body
@@ -27,13 +27,9 @@ Content-Type: multipart/form-data
 ```json
 {
     "status": 200,
-    "message": "검색결과 저장 성공",
-    "data" : {
-              "audio_file" : plqkb0k292.wav,
-              "audio_id" : "plqkb0k2b92",
-              "duration" : 190.30
-             }
-}
+    "audio_id": "cqjNuSkbO6A",
+    "duration": 190.30
+    "data" : Audio File (추후 streamHttpresponse 로 바뀔 수 있음)
 ```
 
 ### 🤦 Access Failure (추후 보완)
