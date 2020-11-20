@@ -28,7 +28,6 @@ Content-Type: application/json
 ```json
 {
     "status": 200,
-    "message": "Information send success",
     "data" : {
               "user_id" : "qwierknm-dkfjdks-wkdjfkj-kjekfdkfj",
               "interval_number" : 13
