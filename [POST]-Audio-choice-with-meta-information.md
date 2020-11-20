@@ -30,7 +30,7 @@ Content-Type: application/octet-stream
     "status": 200,
     "audio_id" : "plqkb0k2b92",
     "duration" : 190.30
-    "data" : {
+    "data": {
               audio_file
              }
 }
