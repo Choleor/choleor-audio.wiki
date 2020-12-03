@@ -3,7 +3,7 @@
 
 | METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-| `POST` | /audio/youtube_url | send selected song_id after click next button |
+| `POST` | /audio/youtube | send selected song_id after click next button |
 
 ### 📧 Request Header
 ```
@@ -13,7 +13,7 @@ Content-Type: application/json
 ### ✉️ Request Body
 ```json
 {
-    "youtube_url" : "https://www.youtube.com/watch?v=cqjNuSkbO6A"
+    "url" : "https://www.youtube.com/watch?v=cqjNuSkbO6A"
 }
 ```
 
@@ -30,7 +30,7 @@ Content-Type: application/octet-stream
     "audio_id": "cqjNuSkbO6A",
     "duration": 190.30
     "data":{
-              Audio File(확장자는 non-wav일 수 있음, streamHttpresponse 로 바뀔 수 있음)
+              [Audio File in octet-stream]
             }
 ```
 
