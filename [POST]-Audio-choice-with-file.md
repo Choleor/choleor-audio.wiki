@@ -12,8 +12,8 @@ Content-Type: application/octet-stream
 ### ✉️ Request Body
 ```json
 {
-     "audio_file": filename.mp3(or .wav / .webm),
-     "extension": "mp3"
+     "audio_file": "Wav file",
+     "extension": "wav"
 }
 ```
 
@@ -30,8 +30,8 @@ Content-Type: multipart/form-data
     "audio_id": "12d2dba3-62dd-4208-90ee-8ed860a600c2",
     "duration": 130.51,
     "data" : {
-              audio_file
-             }
+              "Audio File in octet-stream"
+            }
 }
 ```
 
