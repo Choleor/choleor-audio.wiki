@@ -3,7 +3,7 @@
 
 | METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-| `POST` | /audio/youtube | send selected song_id after click next button |
+| `POST` | /audio/youtube | send youtube url after click next button |
 
 ### 📧 Request Header
 ```
@@ -32,14 +32,6 @@ Content-Type: application/octet-stream
     "data":{
               "Audio File in octet-stream"
             }
-```
-
-### 🤦 Access Failure (추후 보완)
-```json
-{
-    "status": 400,
-    "message": "Not found"
-}
 ```
 
 ### 🤦 Internal Server Error
