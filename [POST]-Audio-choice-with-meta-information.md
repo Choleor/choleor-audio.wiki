@@ -3,7 +3,7 @@
 
 | METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-| `POST` | /audio/meta | send selected song_id after click next button |
+| `POST` | /audio/meta | send artist and title information after click next button |
 
 ### 📧 Request Header
 ```
@@ -29,10 +29,10 @@ Content-Type: application/octet-stream
 {
     "status": 200,
     "audio_id" : "plqkb0k2b92",
-    "duration" : 190.30
+    "duration" : 190.30,
     "data": {
-              audio_file
-             }
+              "Audio File in octet-stream"
+            }
 }
 ```
 
