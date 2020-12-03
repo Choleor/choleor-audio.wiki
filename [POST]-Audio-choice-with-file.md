@@ -19,7 +19,7 @@ Content-Type: application/octet-stream
 
 ### 📧 Response Header
 ```
-Content-Type: multipart/form-data
+Content-Type: application/octet-stream
 ```
 
 ### ✉️ Response Body
