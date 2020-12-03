@@ -30,7 +30,7 @@ Content-Type: application/octet-stream
     "audio_id": "cqjNuSkbO6A",
     "duration": 190.30
     "data":{
-              [Audio File in octet-stream]
+              "Audio File in octet-stream"
             }
 ```
 
