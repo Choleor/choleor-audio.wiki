@@ -36,14 +36,6 @@ Content-Type: application/octet-stream
 }
 ```
 
-### 🤦 Access Failure (추후 보완)
-```json
-{
-    "status": 400,
-    "message": "Not found"
-}
-```
-
 ### 🤦 Internal Server Error
 ```json
 {
